@@ -1,0 +1,23 @@
+{
+  "benchmark_id": "end_to_end_latency_256_256",
+  "model": "lfm2-vl-450m-cq4",
+  "parameter_prefill_tokens": 256,
+  "parameter_decode_tokens": 256,
+  "reps": 5,
+  "readiness_hottest_below_c": 38,
+  "cactus_commit": "11df05f10796132dc700c30fc41d874ea987db5f",
+  "device_name": "AYN Thor",
+  "device_form_factor": "phone",
+  "device_os_name": "Android",
+  "device_os_version": "13",
+  "device_os_build": "eng.Thor.20260206.163241",
+  "device_os_security_patch": "2024-01-01",
+  "device_cpu_arch": "aarch64",
+  "device_os_family": "android",
+  "device_chip_model": "QCS8550",
+  "device_ram_bytes": 11812249600,
+  "device_fan_mode": "5",
+  "device_performance_mode": "0",
+  "total_time_ms": 4905.701953125,
+  "total_time_ms_stddev": 37.32446513128081
+}

@@ -18,6 +18,7 @@ files.
 | ONNX Runtime GenAI | `vendor/onnxruntime-genai` | MIT | Built into the iOS app by `ios/build-onnx-genai.sh`. |
 | sentry-native | `vendor/sentry-native` | MIT | Built into the Android native benchmark process. |
 | KleidiAI | `vendor/kleidiai` | Apache-2.0 | Optional Android native build path when `PIPETTE_ENABLE_KLEIDIAI=1`. Its `LICENSES/` also carries BSD-3-Clause, which covers only the googletest archive under `third_party/` that its own tests use. |
+| Cactus | `vendor/cactus` | Cactus Compute License (custom; free use is limited to individuals, education, research, non-commercial use, qualifying non-profits and organizations under USD 2M in both funding and revenue; otherwise a commercial license is required) | Linked into the Android `pipette-cactus` binary, with the libcurl and prebuilt mbedTLS archives it ships. The license of those mbedTLS archives is not verified. |
 
 ## Bundled Binary Tools
 

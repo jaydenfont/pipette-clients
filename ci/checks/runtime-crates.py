@@ -29,6 +29,7 @@ import sys
 from pathlib import Path
 
 RUNTIME_CRATES = (
+    "pipette-cactus",
     "pipette-llamacpp",
     "pipette-mlx",
     "pipette-coreai",

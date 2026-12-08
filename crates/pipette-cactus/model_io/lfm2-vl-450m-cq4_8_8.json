@@ -1,0 +1,39 @@
+{
+  "model": "lfm2-vl-450m-cq4",
+  "reference_tokenizer": "LiquidAI/LFM2-VL-450M",
+  "prefill_tokens": 8,
+  "decode_tokens": 8,
+  "input_text": "The history of scientific inquiry demonstrates ",
+  "input_token_ids": [
+    1,
+    1098,
+    3129,
+    803,
+    6799,
+    30048,
+    23313,
+    730
+  ],
+  "output_token_ids": [
+    896,
+    6799,
+    30048,
+    856,
+    768,
+    1996,
+    803,
+    12037
+  ],
+  "output_text": " that scientific inquiry is a process of discovery",
+  "attempts_identical": true,
+  "input_ids_match_reference": true,
+  "engine_reply": {
+    "prefill_tps": 58.66,
+    "decode_tps": 62.35,
+    "time_to_first_token_ms": 136.66,
+    "total_time_ms": 248.92,
+    "prefill_tokens": null,
+    "decode_tokens": null,
+    "ram_usage_mb": 218.6
+  }
+}

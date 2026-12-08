@@ -29,6 +29,7 @@ members = [
     "crates/pipette-torch-oai",
     "crates/pipette-cli",
     "tools/pipette-ios-proxy",
+    "crates/pipette-cactus",
 ]
 # pipette-android is the Android engine cdylib (the root CMakeLists.txt runs
 # `cargo build -p pipette-android`); on the host it compiles to stubs. A member so

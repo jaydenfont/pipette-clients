@@ -91,6 +91,7 @@ skip = [
 # a change to one runtime cannot reach another. `ci/checks/runtime-crates.py`
 # requires this list to name exactly its runtime crates.
 deny = [
+    { crate = "pipette-cactus", wrappers = ["pipette-cli"], reason = "only pipette-cli may use a runtime crate" },
     { crate = "pipette-llamacpp", wrappers = ["pipette-cli"], reason = "only pipette-cli may use a runtime crate" },
     { crate = "pipette-mlx", wrappers = ["pipette-cli"], reason = "only pipette-cli may use a runtime crate" },
     { crate = "pipette-coreai", wrappers = ["pipette-cli"], reason = "only pipette-cli may use a runtime crate" },

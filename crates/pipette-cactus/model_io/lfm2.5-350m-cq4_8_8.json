@@ -1,0 +1,39 @@
+{
+  "model": "lfm2.5-350m-cq4",
+  "reference_tokenizer": "LiquidAI/LFM2.5-350M",
+  "prefill_tokens": 8,
+  "decode_tokens": 8,
+  "input_text": "The history of scientific inquiry demonstrates ",
+  "input_token_ids": [
+    1,
+    1098,
+    3129,
+    803,
+    6799,
+    30048,
+    23313,
+    730
+  ],
+  "output_token_ids": [
+    913,
+    881,
+    7728,
+    6599,
+    1672,
+    8076,
+    30076,
+    23944
+  ],
+  "output_text": "19th-century scientists like **Charles Darwin",
+  "attempts_identical": true,
+  "input_ids_match_reference": true,
+  "engine_reply": {
+    "prefill_tps": 63.57,
+    "decode_tps": 63.39,
+    "time_to_first_token_ms": 126.22,
+    "total_time_ms": 236.66,
+    "prefill_tokens": null,
+    "decode_tokens": null,
+    "ram_usage_mb": 213.64
+  }
+}
